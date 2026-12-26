@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact - LuxeCart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="images/LuxeCart logo.jpg" alt="LuxeCart Logo">
+                <h2>LuxeCart.</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="collections.html">Collections</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Contact Page -->
+    <main class="contact-main">
+
+        <section class="contact-box">
+
+            <h1>Hello! How can we help you?</h1>
+
+            <p class="contact-intro">
+                Choose a topic below to get help with your shopping experience.
+            </p>
+
+            <!-- Customer Support Options -->
+            <div class="support-grid">
+
+                <button type="button" class="support-card" data-topic="Orders">
+                    <h3>Your Orders</h3>
+                    <p>Track, cancel or manage orders.</p>
+                </button>
+
+                <button type="button" class="support-card" data-topic="Returns & Refunds">
+                    <h3>Returns & Refunds</h3>
+                    <p>Return items and check refunds.</p>
+                </button>
+
+                <button type="button" class="support-card" data-topic="Payments">
+                    <h3>Payments</h3>
+                    <p>Payment methods and issues.</p>
+                </button>
+
+                <button type="button" class="support-card" data-topic="Products">
+                    <h3>Products</h3>
+                    <p>Product details and availability.</p>
+                </button>
+
+                <button type="button" class="support-card" data-topic="Account">
+                    <h3>Your Account</h3>
+                    <p>Login and account settings.</p>
+                </button>
+
+                <button type="button" class="support-card" data-topic="Customer Support">
+                    <h3>Customer Support</h3>
+                    <p>Get help with other questions.</p>
+                </button>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-box">
+
+                <h2>Still need help? Send us a Message</h2>
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <input type="text" id="customerName"
+                            placeholder="Your Name" required>
+
+                        <input type="email" id="customerEmail"
+                            placeholder="Email Address" required>
+
+                        <input type="text" id="orderId"
+                            placeholder="Order ID (Optional)">
+
+                    </div>
+
+                    <select id="issueType" required>
+                        <option value="">Select Your Issue</option>
+                        <option value="Orders">Orders</option>
+                        <option value="Returns & Refunds">Returns & Refunds</option>
+                        <option value="Payments">Payments</option>
+                        <option value="Products">Products</option>
+                        <option value="Account">Account</option>
+                        <option value="Customer Support">Customer Support</option>
+                    </select>
+
+                    <textarea id="message"
+                        placeholder="Describe your issue..."
+                        rows="2" required></textarea>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Request
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 LuxeCart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
